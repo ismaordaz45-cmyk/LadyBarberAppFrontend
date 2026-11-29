@@ -2,7 +2,7 @@
   "expo": {
     "name": "LadyBarberApp",
     "slug": "LadyBarberApp",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "orientation": "portrait",
     "icon": "./assets/images/ladybarber-icon.png",
     "scheme": "ladybarberapp",
@@ -12,7 +12,7 @@
     },
     "android": {
       "package": "com.ismaordaz45.ladybarberapp",
-      "versionCode": 1,
+      "versionCode": 2,
       "adaptiveIcon": {
         "backgroundColor": "#1B3654",
         "foregroundImage": "./assets/images/ladybarber-adaptive-icon.png"
